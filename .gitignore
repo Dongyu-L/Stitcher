@@ -1,0 +1,9 @@
+/target
+.DS_STORE
+/.classpath
+/.project
+/.settings/
+
+# IntelliJ  #
+.idea/
+*.iml
